@@ -1,0 +1,69 @@
+{
+  "LanguageSwitcher": {
+    "label": "Limbă"
+  },
+  "Nav": {
+    "searchPlaceholder": "Caută produse",
+    "searchTitle": "Instalează un furnizor de căutare pentru a activa căutarea produselor",
+    "quote": "Cere o ofertă"
+  },
+  "MegaMenu": {
+    "products": "Produse"
+  },
+  "MobileMenu": {
+    "open": "Deschide meniul",
+    "close": "Închide meniul",
+    "menuLabel": "Meniu",
+    "products": "Toate produsele",
+    "categories": "Categorii",
+    "language": "Limbă",
+    "contact": "Contact",
+    "terms": "Termeni și condiții",
+    "privacy": "Politica de confidențialitate"
+  },
+  "CartMismatchBanner": {
+    "message": "Coșul nu este conectat la contul tău",
+    "connect": "Conectează coșul",
+    "connecting": "Se conectează.."
+  },
+  "NotFound": {
+    "title": "Pagina nu a fost găsită",
+    "description": "Pagina pe care ai încercat să o accesezi nu există.",
+    "goHome": "Mergi la pagina principală"
+  },
+  "Footer": {
+    "rights": "Toate drepturile rezervate.",
+    "categories": "Categorii",
+    "collections": "Colecții"
+  },
+  "CartTotals": {
+    "subtotal": "Subtotal (fără livrare și taxe)",
+    "discount": "Discount",
+    "shipping": "Livrare",
+    "taxes": "Taxe",
+    "giftCard": "Card cadou",
+    "total": "Total"
+  },
+  "DeleteButton": {
+    "remove": "Elimină"
+  },
+  "PromptModal": {
+    "cancel": "Anulează",
+    "continue": "Continuă"
+  },
+  "CategoryPage": {
+    "noProducts": "Niciun produs găsit pentru această categorie.",
+    "backToAllProducts": "Înapoi la toate produsele",
+    "breadcrumbBase": "Produse"
+  },
+  "Validation": {
+    "required": "Acest câmp este obligatoriu",
+    "invalidEmail": "Introdu o adresă de email validă",
+    "invalidPhone": "Introdu un număr de telefon valid (ex.: +40 712 345 678)",
+    "invalidPostalCode": "Introdu un cod poștal valid",
+    "invalidVat": "Introdu un CUI / cod fiscal valid",
+    "invalidRegNumber": "Introdu un număr valid de la Registrul Comerțului (ex.: J40/1234/2020)",
+    "invalidIban": "Introdu un IBAN valid (ex.: RO49AAAA1B31007593840000)",
+    "invalidPassword": "Parola trebuie să aibă minim 8 caractere și cel puțin o cifră."
+  }
+}

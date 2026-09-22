@@ -1,0 +1,277 @@
+{
+  "Cart": {
+    "title": "Coș",
+    "itemsCount": "Ai {count, plural, =0 {niciun produs} one {# produs} few {# produse} other {# de produse}} în coș",
+    "toasts": {
+      "lockedForApproval": "Coșul este blocat până la aprobare.",
+      "addError": "Nu am putut adăuga produsul în coș.",
+      "removed": "Produs eliminat din coș.",
+      "removeError": "Nu am putut elimina produsul.",
+      "updateQuantityError": "Nu am putut actualiza cantitatea.",
+      "emptied": "Coșul a fost golit.",
+      "emptyError": "Nu am putut goli coșul.",
+      "promoAdded": "Cod promoțional aplicat.",
+      "promoAddError": "Nu am putut aplica codul promoțional.",
+      "promoRemoved": "Cod promoțional eliminat.",
+      "promoRemoveError": "Nu am putut elimina codul promoțional."
+    }
+  },
+  "EmptyCart": {
+    "heading": "Coș",
+    "description": "Nu ai niciun produs în coș. Hai să schimbăm asta - folosește linkul de mai jos ca să răsfoiești produsele noastre.",
+    "explore": "Explorează produsele"
+  },
+  "CartItem": {
+    "brand": "MARCĂ",
+    "note": "Notă:",
+    "addNote": "Adaugă notă"
+  },
+  "CartDrawer": {
+    "title": "Coș",
+    "itemsCount": "Ai {count, plural, =0 {niciun produs} one {# produs} few {# produse} other {# de produse}} în coș",
+    "empty": "Coșul tău este gol",
+    "subtotal": "Subtotal",
+    "viewCart": "Vezi coșul",
+    "secureCheckout": "Finalizează comanda",
+    "spendingLimitExceeded": "Limită de cheltuieli depășită",
+    "spendingLimitMessage": "Această comandă depășește limita ta de cheltuieli. Contactează managerul pentru aprobare."
+  },
+  "CartSummary": {
+    "checkout": "Finalizează comanda",
+    "spendingLimitExceeded": "Limită de cheltuieli depășită",
+    "spendingLimitMessage": "Această comandă depășește limita ta de cheltuieli.",
+    "spendingLimitContact": "Contactează managerul pentru aprobare.",
+    "requestQuote": "Solicită ofertă",
+    "emptyCart": "Golește coșul",
+    "emptyCartConfirmTitle": "Golești coșul?",
+    "emptyCartConfirmDescription": "Toate produsele din coș vor fi eliminate. Această acțiune nu poate fi anulată."
+  },
+  "Totals": {
+    "subtotal": "Subtotal (fără livrare)",
+    "priceExVat": "Preț fără TVA",
+    "discount": "Reducere",
+    "shipping": "Livrare",
+    "shippingFrom": "de la {amount}",
+    "taxes": "TVA",
+    "giftCard": "Card cadou",
+    "total": "Total",
+    "itemsCount": "Total: {count, plural, =0 {niciun produs} one {# produs} few {# produse} other {# de produse}}"
+  },
+  "CartApproval": {
+    "pendingTitle": "Comandă în așteptarea aprobării",
+    "pendingBody": "Comanda ta a fost trimisă spre aprobare către {approver}.",
+    "pendingNote": "Vei fi notificat prin email când va fi aprobată. Plata se face după aprobare.",
+    "awaitingAdmin": "administratorul companiei",
+    "awaitingSalesManager": "managerul de vânzări",
+    "awaitingBoth": "administratorul companiei și managerul de vânzări",
+    "rejectedTitle": "Comandă respinsă",
+    "rejectedPrefix": "Acest coș a fost respins. Poți solicita din nou aprobarea din",
+    "checkoutPage": "pagina de finalizare a comenzii",
+    "approvedTitle": "Comandă aprobată",
+    "approved": "Acest coș a fost aprobat și poate fi finalizat acum."
+  },
+  "SignInPrompt": {
+    "line1": "Autentifică-te pentru",
+    "line2": "o finalizare mai rapidă.",
+    "register": "Înregistrare",
+    "login": "Autentificare",
+    "bannerAlt": "Imagine de fundal pentru autentificare"
+  },
+  "AddressForm": {
+    "firstName": "Prenume",
+    "lastName": "Nume",
+    "phone": "Telefon",
+    "entityIndividual": "Persoană fizică",
+    "entityCompany": "Firmă",
+    "companyName": "Nume companie",
+    "companyCui": "CUI",
+    "companyRegCom": "Nr. Reg. Com.",
+    "address": "Adresă",
+    "street": "Strada",
+    "streetNumber": "Număr",
+    "block": "Bloc",
+    "entrance": "Scară",
+    "floor": "Etaj",
+    "apartment": "Apartament",
+    "postalCode": "Cod poștal",
+    "city": "Oraș",
+    "province": "Județ",
+    "country": "Țară",
+    "sameAsShipping": "Identică cu adresa de livrare",
+    "chooseAddress": "Alege o adresă",
+    "savedAddressesPrompt": "Salut, {name}! Vrei să folosești una dintre adresele salvate?"
+  },
+  "BillingAddress": {
+    "title": "Adresă de facturare",
+    "nextStep": "Pasul următor"
+  },
+  "ContactDetailsForm": {
+    "email": "Email",
+    "firstName": "Prenume",
+    "lastName": "Nume",
+    "phone": "Telefon",
+    "comment": "Comentarii",
+    "commentHelp": "Comentariul va apărea doar pe factură și pe confirmarea comenzii și nu va fi citit de comerciant."
+  },
+  "ContactDetails": {
+    "title": "Detalii de contact",
+    "edit": "Editează",
+    "reviewOrder": "Verifică comanda",
+    "nextStep": "Pasul următor",
+    "note": "Comentariu:"
+  },
+  "Company": {
+    "title": "Companie"
+  },
+  "CompanyForm": {
+    "orderOnBehalf": "Comandă în numele {name}",
+    "customCheckout": "Finalizare personalizată"
+  },
+  "Shipping": {
+    "title": "Metodă de livrare",
+    "edit": "Editează",
+    "nextStep": "Pasul următor",
+    "unavailableForAddress": "Indisponibil pentru această adresă",
+    "priceUnavailable": "Preț indisponibil",
+    "noCourierForAddress": "Niciun curier nu poate livra la această adresă. Verifică strada, numărul, orașul și codul poștal."
+  },
+  "Payment": {
+    "title": "Metodă de plată",
+    "edit": "Editează",
+    "enterCardDetails": "Introdu datele cardului:",
+    "enterCardDetailsButton": "Introdu datele cardului",
+    "nextStep": "Pasul următor",
+    "giftCard": "Card cadou",
+    "paymentMethod": "Metodă de plată"
+  },
+  "PaymentButton": {
+    "selectMethod": "Selectează o metodă de plată",
+    "placeOrder": "Plasează comanda",
+    "approvalBoth": "Această comandă necesită aprobare atât din partea unui administrator de companie, cât și a unui manager de vânzări.",
+    "approvalAdmin": "Această comandă necesită aprobarea unui administrator de companie.",
+    "approvalSalesManager": "Această comandă necesită aprobarea unui manager de vânzări.",
+    "approvalRequested": "Aprobare solicitată",
+    "requestApproval": "Solicită aprobare"
+  },
+  "PaymentTest": {
+    "attention": "Atenție:",
+    "testingOnly": "Doar în scop de testare."
+  },
+  "PromotionCode": {
+    "enterCode": "Introdu cod promoțional",
+    "apply": "Aplică",
+    "applied": "{count, plural, one {Promoție aplicată:} other {Promoții aplicate:}}",
+    "remove": "Elimină codul de reducere din comandă"
+  },
+  "Review": {
+    "agreementPrefix": "Finalizând această comandă, sunt de acord cu",
+    "termsOfSale": "Termenii și condițiile de vânzare ↗",
+    "and": "și cu",
+    "privacyPolicy": "Politica de confidențialitate ↗",
+    "spendingLimitMessage": "Această comandă depășește limita ta de cheltuieli.",
+    "spendingLimitContact": "Contactează managerul pentru aprobare.",
+    "placeOrder": "Plasează comanda"
+  },
+  "ShippingAddress": {
+    "title": "Adresă de livrare",
+    "edit": "Editează",
+    "nextStep": "Pasul următor"
+  },
+  "CheckoutForm": {
+    "backToCart": "Înapoi la coș",
+    "awaitingApprovalTitle": "Plata este blocată până la aprobare",
+    "awaitingApprovalBody": "Comanda ta va putea fi plătită imediat ce va fi aprobată de companie.",
+    "awaitingApprovalNote": "Vei fi notificat prin email cu rezultatul.",
+    "awaitingAdminPayTitle": "Comandă aprobată — plata se face de administrator",
+    "awaitingAdminPayBody": "Comanda a fost aprobată. Un administrator al companiei trebuie să finalizeze plata."
+  },
+  "FreeShipping": {
+    "unlocked": "Livrare gratuită deblocată!",
+    "unlock": "Deblochează livrarea gratuită",
+    "away": "Mai ai nevoie de {amount}",
+    "viewCart": "Vezi coșul",
+    "viewProducts": "Vezi produsele"
+  },
+  "CheckoutMeta": {
+    "title": "Finalizare comandă"
+  },
+  "CartMeta": {
+    "title": "Coș",
+    "description": "Vezi coșul tău"
+  },
+  "CartNotFound": {
+    "title": "Pagina nu a fost găsită",
+    "description": "Coșul pe care ai încercat să-l accesezi nu există. Șterge cookie-urile și încearcă din nou.",
+    "goHome": "Mergi la pagina principală"
+  },
+  "OrderConfirmedMeta": {
+    "title": "Comandă confirmată",
+    "description": "Achiziția ta a fost finalizată cu succes"
+  },
+  "OrderCompleted": {
+    "thankYou": "Mulțumim!",
+    "placedSuccessfully": "Comanda ta a fost plasată cu succes.",
+    "summary": "Rezumat"
+  },
+  "OrderHelp": {
+    "needHelp": "Ai nevoie de ajutor?",
+    "contact": "Contact",
+    "returns": "Retururi și schimburi"
+  },
+  "OrderDetails": {
+    "title": "Detalii",
+    "orderNumber": "Număr comandă",
+    "orderDate": "Data comenzii",
+    "confirmationSent": "Am trimis detaliile de confirmare a comenzii la adresa {email}.",
+    "back": "Înapoi"
+  },
+  "OrderSummary": {
+    "title": "Rezumatul comenzii",
+    "subtotal": "Subtotal",
+    "discount": "Reducere",
+    "shipping": "Livrare",
+    "taxes": "Taxe",
+    "total": "Total"
+  },
+  "OrderItems": {
+    "original": "Preț inițial:"
+  },
+  "OrderPaymentDetails": {
+    "title": "Plată",
+    "method": "Metodă de plată",
+    "details": "Detalii plată",
+    "paidAt": "{amount} plătit la {date}"
+  },
+  "OrderShippingDetails": {
+    "title": "Adresă de livrare"
+  },
+  "OrderInvoiceAwb": {
+    "title": "Documente & livrare",
+    "invoiceLabel": "Factură {number}",
+    "downloadPdf": "Descarcă PDF",
+    "awbLabel": "AWB {number}",
+    "trackShipment": "Urmărește coletul",
+    "statusPending": "Comandă în pregătire",
+    "statusInTransit": "În curs de livrare",
+    "statusProblem": "Necesită verificare",
+    "statusDelivered": "Livrat",
+    "historyToggle": "Istoric livrare"
+  },
+  "OrderBillingDetails": {
+    "title": "Adresă de facturare"
+  },
+  "Quotes": {
+    "promptTitle": "Solicită o ofertă",
+    "promptStep1": "<login>Autentifică-te</login> sau <createAccount>creează un cont</createAccount>",
+    "promptStep2": "Adaugă produse în coș",
+    "promptStep3": "Deschide coșul și apasă „Solicită o ofertă”",
+    "confirmTitle": "Trimite solicitarea de ofertă",
+    "confirmBody": "Ești pe cale să soliciți o ofertă pentru coș. Dacă confirmi, coșul va fi transformat în ofertă.",
+    "cancel": "Anulează",
+    "submit": "Trimite",
+    "createError": "Solicitarea de ofertă nu a putut fi creată",
+    "emptyCartPromptTitle": "Coșul tău este gol",
+    "emptyCartPromptBody": "Adaugă produse în coș pentru a putea solicita o ofertă.",
+    "emptyCartPromptCta": "Continuă cumpărăturile"
+  }
+}

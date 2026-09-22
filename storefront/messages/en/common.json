@@ -1,0 +1,69 @@
+{
+  "LanguageSwitcher": {
+    "label": "Language"
+  },
+  "Nav": {
+    "searchPlaceholder": "Search for products",
+    "searchTitle": "Install a search provider to enable product search",
+    "quote": "Request a Quote"
+  },
+  "MegaMenu": {
+    "products": "Products"
+  },
+  "MobileMenu": {
+    "open": "Open menu",
+    "close": "Close menu",
+    "menuLabel": "Menu",
+    "products": "All products",
+    "categories": "Categories",
+    "language": "Language",
+    "contact": "Contact",
+    "terms": "Terms & conditions",
+    "privacy": "Privacy policy"
+  },
+  "CartMismatchBanner": {
+    "message": "Cart is not connected to your account",
+    "connect": "Connect cart",
+    "connecting": "Connecting.."
+  },
+  "Footer": {
+    "rights": "All rights reserved.",
+    "categories": "Categories",
+    "collections": "Collections"
+  },
+  "CartTotals": {
+    "subtotal": "Subtotal (excl. shipping and taxes)",
+    "discount": "Discount",
+    "shipping": "Shipping",
+    "taxes": "Taxes",
+    "giftCard": "Gift card",
+    "total": "Total"
+  },
+  "DeleteButton": {
+    "remove": "Remove"
+  },
+  "PromptModal": {
+    "cancel": "Cancel",
+    "continue": "Continue"
+  },
+  "CategoryPage": {
+    "noProducts": "No products found for this category.",
+    "backToAllProducts": "Back to all products",
+    "breadcrumbBase": "Products"
+  },
+  "Validation": {
+    "required": "This field is required",
+    "invalidEmail": "Enter a valid email address",
+    "invalidPhone": "Enter a valid phone number (e.g. +40 712 345 678)",
+    "invalidPostalCode": "Enter a valid postal code",
+    "invalidVat": "Enter a valid VAT / tax ID",
+    "invalidRegNumber": "Enter a valid trade register number (e.g. J40/1234/2020)",
+    "invalidIban": "Enter a valid IBAN (e.g. RO49AAAA1B31007593840000)",
+    "invalidPassword": "Password must be at least 8 characters long and contain at least one digit."
+  },
+  "NotFound": {
+    "title": "Page not found",
+    "description": "The page you tried to access does not exist.",
+    "goHome": "Go to homepage"
+  }
+}

@@ -1,0 +1,277 @@
+{
+  "Cart": {
+    "title": "Cart",
+    "itemsCount": "You have {count, plural, =0 {no items} one {# item} other {# items}} in your cart",
+    "toasts": {
+      "lockedForApproval": "This cart is locked for approval.",
+      "addError": "Couldn't add the item to your cart.",
+      "removed": "Item removed from cart.",
+      "removeError": "Couldn't remove the item.",
+      "updateQuantityError": "Couldn't update the quantity.",
+      "emptied": "Cart emptied.",
+      "emptyError": "Couldn't empty the cart.",
+      "promoAdded": "Promotion code applied.",
+      "promoAddError": "Couldn't apply the promotion code.",
+      "promoRemoved": "Promotion code removed.",
+      "promoRemoveError": "Couldn't remove the promotion code."
+    }
+  },
+  "EmptyCart": {
+    "heading": "Cart",
+    "description": "You don't have anything in your cart. Let's change that, use the link below to start browsing our products.",
+    "explore": "Explore products"
+  },
+  "CartItem": {
+    "brand": "BRAND",
+    "note": "Note:",
+    "addNote": "Add note"
+  },
+  "CartDrawer": {
+    "title": "Cart",
+    "itemsCount": "You have {count, plural, =0 {no items} one {# item} other {# items}} in your cart",
+    "empty": "Your cart is empty",
+    "subtotal": "Subtotal",
+    "viewCart": "View Cart",
+    "secureCheckout": "Secure Checkout",
+    "spendingLimitExceeded": "Spending Limit Exceeded",
+    "spendingLimitMessage": "This order exceeds your spending limit. Please contact your manager for approval."
+  },
+  "CartSummary": {
+    "checkout": "Checkout",
+    "spendingLimitExceeded": "Spending Limit Exceeded",
+    "spendingLimitMessage": "This order exceeds your spending limit.",
+    "spendingLimitContact": "Please contact your manager for approval.",
+    "requestQuote": "Request Quote",
+    "emptyCart": "Empty Cart",
+    "emptyCartConfirmTitle": "Empty your cart?",
+    "emptyCartConfirmDescription": "All items in your cart will be removed. This action cannot be undone."
+  },
+  "Totals": {
+    "subtotal": "Subtotal (excl. shipping)",
+    "priceExVat": "Price excl. VAT",
+    "discount": "Discount",
+    "shipping": "Shipping",
+    "shippingFrom": "from {amount}",
+    "taxes": "Taxes",
+    "giftCard": "Gift card",
+    "total": "Total",
+    "itemsCount": "Total: {count, plural, =0 {no items} one {# item} other {# items}}"
+  },
+  "CartApproval": {
+    "pendingTitle": "Order awaiting approval",
+    "pendingBody": "Your order has been sent for approval to {approver}.",
+    "pendingNote": "You'll be notified by email once it's approved. Payment happens after approval.",
+    "awaitingAdmin": "your company administrator",
+    "awaitingSalesManager": "your sales manager",
+    "awaitingBoth": "your company administrator and sales manager",
+    "rejectedTitle": "Order rejected",
+    "rejectedPrefix": "This cart has been rejected. You can re-request approval from the",
+    "checkoutPage": "checkout page",
+    "approvedTitle": "Order approved",
+    "approved": "This cart has been approved and can now be completed."
+  },
+  "SignInPrompt": {
+    "line1": "Log in for",
+    "line2": "faster checkout.",
+    "register": "Register",
+    "login": "Log in",
+    "bannerAlt": "Login banner background"
+  },
+  "AddressForm": {
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone",
+    "entityIndividual": "Individual",
+    "entityCompany": "Company",
+    "companyName": "Company name",
+    "companyCui": "Tax ID (CUI)",
+    "companyRegCom": "Trade Registry No.",
+    "address": "Address",
+    "street": "Street",
+    "streetNumber": "Number",
+    "block": "Block",
+    "entrance": "Entrance/Stairway",
+    "floor": "Floor",
+    "apartment": "Apartment",
+    "postalCode": "Postal code",
+    "city": "City",
+    "province": "Province",
+    "country": "Country",
+    "sameAsShipping": "Same as shipping address",
+    "chooseAddress": "Choose an address",
+    "savedAddressesPrompt": "Hi {name}, do you want to use one of your saved addresses?"
+  },
+  "BillingAddress": {
+    "title": "Billing Address",
+    "nextStep": "Next step"
+  },
+  "ContactDetailsForm": {
+    "email": "Email",
+    "firstName": "First name",
+    "lastName": "Last name",
+    "phone": "Phone",
+    "comment": "Comments",
+    "commentHelp": "The comment will only appear on the invoice and order confirmation and will not be read by the merchant."
+  },
+  "ContactDetails": {
+    "title": "Contact Details",
+    "edit": "Edit",
+    "reviewOrder": "Review order",
+    "nextStep": "Next step",
+    "note": "Comment:"
+  },
+  "Company": {
+    "title": "Company"
+  },
+  "CompanyForm": {
+    "orderOnBehalf": "Order on behalf of {name}",
+    "customCheckout": "Custom checkout"
+  },
+  "Shipping": {
+    "title": "Delivery Method",
+    "edit": "Edit",
+    "nextStep": "Next step",
+    "unavailableForAddress": "Unavailable for this address",
+    "priceUnavailable": "Price unavailable",
+    "noCourierForAddress": "No courier can deliver to this address. Please double-check the street, number, city and postal code."
+  },
+  "Payment": {
+    "title": "Payment Method",
+    "edit": "Edit",
+    "enterCardDetails": "Enter your card details:",
+    "enterCardDetailsButton": "Enter card details",
+    "nextStep": "Next step",
+    "giftCard": "Gift card",
+    "paymentMethod": "Payment method"
+  },
+  "PaymentButton": {
+    "selectMethod": "Select a payment method",
+    "placeOrder": "Place order",
+    "approvalBoth": "This order requires approval by both a company admin and a sales manager.",
+    "approvalAdmin": "This order requires approval by a company admin.",
+    "approvalSalesManager": "This order requires approval by a sales manager.",
+    "approvalRequested": "Approval Requested",
+    "requestApproval": "Request Approval"
+  },
+  "PaymentTest": {
+    "attention": "Attention:",
+    "testingOnly": "For testing purposes only."
+  },
+  "PromotionCode": {
+    "enterCode": "Enter Promotion Code",
+    "apply": "Apply",
+    "applied": "{count, plural, one {Promotion applied:} other {Promotions applied:}}",
+    "remove": "Remove discount code from order"
+  },
+  "Review": {
+    "agreementPrefix": "By Completing this order, I agree to {store}'s",
+    "termsOfSale": "Terms of Sale ↗",
+    "and": "and",
+    "privacyPolicy": "Privacy Policy ↗",
+    "spendingLimitMessage": "This order exceeds your spending limit.",
+    "spendingLimitContact": "Please contact your manager for approval.",
+    "placeOrder": "Place Order"
+  },
+  "ShippingAddress": {
+    "title": "Shipping Address",
+    "edit": "Edit",
+    "nextStep": "Next step"
+  },
+  "CheckoutForm": {
+    "backToCart": "Back to shopping cart",
+    "awaitingApprovalTitle": "Payment is locked until approval",
+    "awaitingApprovalBody": "Your order can be paid as soon as your company approves it.",
+    "awaitingApprovalNote": "You'll be notified by email with the outcome.",
+    "awaitingAdminPayTitle": "Order approved — payment is completed by an admin",
+    "awaitingAdminPayBody": "This order has been approved. A company administrator needs to complete payment."
+  },
+  "FreeShipping": {
+    "unlocked": "Free Shipping unlocked!",
+    "unlock": "Unlock Free Shipping",
+    "away": "Only {amount} away",
+    "viewCart": "View cart",
+    "viewProducts": "View Products"
+  },
+  "CheckoutMeta": {
+    "title": "Checkout"
+  },
+  "CartMeta": {
+    "title": "Cart",
+    "description": "View your cart"
+  },
+  "CartNotFound": {
+    "title": "Page not found",
+    "description": "The cart you tried to access does not exist. Clear your cookies and try again.",
+    "goHome": "Go to frontpage"
+  },
+  "OrderConfirmedMeta": {
+    "title": "Order Confirmed",
+    "description": "Your purchase was successful"
+  },
+  "OrderCompleted": {
+    "thankYou": "Thank you!",
+    "placedSuccessfully": "Your order was placed successfully.",
+    "summary": "Summary"
+  },
+  "OrderHelp": {
+    "needHelp": "Need help?",
+    "contact": "Contact",
+    "returns": "Returns & Exchanges"
+  },
+  "OrderDetails": {
+    "title": "Details",
+    "orderNumber": "Order Number",
+    "orderDate": "Order Date",
+    "confirmationSent": "We have sent the order confirmation details to {email}.",
+    "back": "Back"
+  },
+  "OrderSummary": {
+    "title": "Order Summary",
+    "subtotal": "Subtotal",
+    "discount": "Discount",
+    "shipping": "Shipping",
+    "taxes": "Taxes",
+    "total": "Total"
+  },
+  "OrderItems": {
+    "original": "Original:"
+  },
+  "OrderPaymentDetails": {
+    "title": "Payment",
+    "method": "Payment method",
+    "details": "Payment details",
+    "paidAt": "{amount} paid at {date}"
+  },
+  "OrderShippingDetails": {
+    "title": "Delivery Address"
+  },
+  "OrderInvoiceAwb": {
+    "title": "Documents & shipping",
+    "invoiceLabel": "Invoice {number}",
+    "downloadPdf": "Download PDF",
+    "awbLabel": "AWB {number}",
+    "trackShipment": "Track shipment",
+    "statusPending": "Order being prepared",
+    "statusInTransit": "On its way",
+    "statusProblem": "Needs review",
+    "statusDelivered": "Delivered",
+    "historyToggle": "Delivery history"
+  },
+  "OrderBillingDetails": {
+    "title": "Billing Address"
+  },
+  "Quotes": {
+    "promptTitle": "Request a quote",
+    "promptStep1": "<login>Log in</login> or <createAccount>create an account</createAccount>",
+    "promptStep2": "Add products to your cart",
+    "promptStep3": "Open cart & click \"Request a quote\"",
+    "confirmTitle": "Submit request for quote",
+    "confirmBody": "You are about to request a quote for the cart. If you confirm, the cart will be converted to a quote.",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "createError": "Failed to create quote request",
+    "emptyCartPromptTitle": "Your cart is empty",
+    "emptyCartPromptBody": "Add products to your cart to request a quote.",
+    "emptyCartPromptCta": "Continue shopping"
+  }
+}

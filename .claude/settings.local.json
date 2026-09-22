@@ -1,0 +1,15 @@
+{
+  "env": {
+    "ENABLE_TOOL_SEARCH": "true"
+  },
+  "permissions": {
+    "allow": [
+      "Bash(docker volume *)",
+      "Bash(pnpm medusa *)",
+      "Bash(rtk read *)"
+    ]
+  },
+  "skillOverrides": {
+    "task-observer": "off"
+  }
+}

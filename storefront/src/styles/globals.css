@@ -1,0 +1,341 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+/*
+ * "Vitrina" design world. Two fields:
+ *   --street-*  exterior chrome, the street at blue hour (header, hero, footer)
+ *   --lamp-*    the lit interior, where shopping happens (grids, PDP, cart, checkout)
+ *   --brass-*   the single shared accent
+ * Task surfaces stay light and calm for evening reading; only the chrome is dusk.
+ */
+:root {
+  --street-900: #1c2530;
+  --street-800: #26313d;
+  --street-700: #35434f;
+  --street-ink: #eae3d3;
+  --street-muted: #9aa7ac;
+  --street-line: #3c4a55;
+
+  --lamp-bg: #f6efe1;
+  --lamp-surface: #fffdf7;
+  --lamp-raised: #fbf5ea;
+  --lamp-ink: #241f1a;
+  --lamp-muted: #6b6156;
+  --lamp-line: #e3d8c4;
+
+  --brass: #b6893f;
+  --brass-deep: #8a6222;
+  --brass-tint: #efe2c6;
+
+  /*
+   * Re-point the Medusa UI preset's light-theme surface + border variables at
+   * the "lamp" palette, so every `bg-ui-bg-*` / `border-ui-border-*` utility and
+   * every @medusajs/ui component picks up warm ivory instead of pure white —
+   * without touching 70 component files. Chrome (street) is set explicitly.
+   */
+  --bg-base: rgba(255, 253, 247, 1);
+  --bg-base-hover: rgba(251, 245, 234, 1);
+  --bg-base-pressed: rgba(246, 239, 225, 1);
+  --bg-subtle: rgba(246, 239, 225, 1);
+  --bg-subtle-hover: rgba(251, 245, 234, 1);
+  --bg-subtle-pressed: rgba(243, 234, 216, 1);
+  --bg-component: rgba(251, 245, 234, 1);
+  --bg-component-hover: rgba(246, 239, 225, 1);
+  --bg-component-pressed: rgba(243, 234, 216, 1);
+  --bg-field: rgba(255, 253, 247, 1);
+  --bg-field-hover: rgba(251, 245, 234, 1);
+  --bg-field-component: rgba(255, 253, 247, 1);
+  --bg-field-component-hover: rgba(251, 245, 234, 1);
+  --border-base: rgba(227, 216, 196, 1);
+  --border-strong: rgba(214, 199, 172, 1);
+
+  /* Primary buttons + interactive text pick up brass instead of near-black / blue. */
+  --button-inverted: rgba(182, 137, 63, 1);
+  --button-inverted-hover: rgba(138, 98, 34, 1);
+  --button-inverted-pressed: rgba(120, 86, 30, 1);
+  --fg-interactive: rgba(138, 98, 34, 1);
+  --fg-interactive-hover: rgba(182, 137, 63, 1);
+  --fg-base: rgba(36, 31, 26, 1);
+  --fg-muted: rgba(107, 97, 86, 1);
+  --fg-subtle: rgba(140, 128, 114, 1);
+}
+
+@layer base {
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  html,
+  body {
+    /* Safety net: a stray fixed-width/overflowing element anywhere in the
+       tree shouldn't be able to open a page-level horizontal scrollbar. */
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  body {
+    background-color: var(--lamp-bg);
+    color: var(--lamp-ink);
+    font-family: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  ::selection {
+    background-color: var(--brass-tint);
+    color: var(--lamp-ink);
+  }
+
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-marcellus), Georgia, Cambria, serif;
+    font-weight: 400;
+    letter-spacing: 0.005em;
+  }
+}
+
+@layer components {
+  /* The exterior chrome: header + footer. Dusk field, warm pale lettering. */
+  .street-chrome {
+    background-color: var(--street-900);
+    color: var(--street-ink);
+  }
+
+  /* An interior panel/card under lamplight. Replaces the starter's grey box. */
+  .lamp-panel {
+    background-color: var(--lamp-surface);
+    border: 1px solid var(--lamp-line);
+    border-radius: 2px;
+  }
+
+  /* Hairline divider, warm not grey. */
+  .hairline {
+    border-color: var(--lamp-line);
+  }
+
+  /* Primary action — an engraved brass plate. */
+  .brass-btn {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-[2px] text-sm font-medium tracking-wide transition-colors duration-200;
+    background-color: var(--brass);
+    color: #fff;
+  }
+  .brass-btn:hover {
+    background-color: var(--brass-deep);
+  }
+  .brass-btn:focus-visible {
+    outline: 2px solid var(--brass-deep);
+    outline-offset: 2px;
+  }
+
+  /* Secondary action on a light surface. */
+  .brass-btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-[2px] text-sm font-medium tracking-wide transition-colors duration-200;
+    background-color: transparent;
+    color: var(--brass-deep);
+    border: 1px solid var(--brass);
+  }
+  .brass-btn-ghost:hover {
+    background-color: var(--brass-tint);
+  }
+
+  /* Small engraved label — brass caps, letterspaced. */
+  .plate-label {
+    @apply text-[11px] uppercase tracking-[0.18em] font-medium;
+    color: var(--brass-deep);
+  }
+
+  /* A faint plaster / laid-paper grain for lamp surfaces. Sits under content. */
+  .grain::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    opacity: 0.5;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.45 0 0 0 0 0.38 0 0 0 0 0.27 0 0 0 0.04 0'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+
+  /* Decorative section divider: a brass rule with a centred diamond. */
+  .ornament-divider {
+    @apply flex items-center gap-4 text-brass/60;
+  }
+  .ornament-divider::before,
+  .ornament-divider::after {
+    content: "";
+    height: 1px;
+    flex: 1;
+    background: currentColor;
+  }
+}
+
+/* Scroll-reveal: progressive enhancement only. Content is visible by default;
+   where `animation-timeline: view()` is supported it fades/rises in on entry. */
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .reveal-up {
+      animation: reveal-up linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 14%;
+    }
+  }
+}
+
+/* A brass rule that draws itself in under a section heading. */
+@keyframes rule-draw {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+.rule-draw {
+  transform-origin: left;
+}
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    .rule-draw {
+      animation: rule-draw cubic-bezier(0.22, 1, 0.36, 1) both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 30%;
+    }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-lamp-in,
+  .animate-glass-sheen,
+  .animate-accordion-open,
+  .animate-accordion-close {
+    animation: none !important;
+  }
+}
+
+@layer utilities {
+  /* Chrome, Safari and Opera */
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none; /* IE and Edge */
+    scrollbar-width: none; /* Firefox */
+  }
+
+  input:focus ~ label,
+  input:not(:placeholder-shown) ~ label {
+    @apply -translate-y-2 text-xsmall-regular;
+  }
+
+  input:focus ~ label {
+    @apply left-0;
+  }
+
+  input:-webkit-autofill,
+  input:-webkit-autofill:hover,
+  input:-webkit-autofill:focus,
+  textarea:-webkit-autofill,
+  textarea:-webkit-autofill:hover,
+  textarea:-webkit-autofill:focus,
+  select:-webkit-autofill,
+  select:-webkit-autofill:hover,
+  select:-webkit-autofill:focus {
+    border: 1px solid #212121;
+    -webkit-text-fill-color: #212121;
+    -webkit-box-shadow: 0 0 0px 1000px #fff inset;
+    transition: background-color 5000s ease-in-out 0s;
+  }
+
+  input[type="search"]::-webkit-search-decoration,
+  input[type="search"]::-webkit-search-cancel-button,
+  input[type="search"]::-webkit-search-results-button,
+  input[type="search"]::-webkit-search-results-decoration {
+    -webkit-appearance: none;
+  }
+}
+
+@layer components {
+  .content-container {
+    @apply max-w-[1440px] w-full mx-auto px-6;
+  }
+
+  .contrast-btn {
+    @apply px-4 py-2 border rounded-[2px] transition-colors duration-200 ease-in;
+    border-color: var(--brass);
+    color: var(--brass-deep);
+  }
+  .contrast-btn:hover {
+    background-color: var(--brass);
+    color: #fff;
+  }
+
+  .text-xsmall-regular {
+    @apply text-[10px] leading-4 font-normal;
+  }
+
+  .text-small-regular {
+    @apply text-xs leading-5 font-normal;
+  }
+
+  .text-small-semi {
+    @apply text-xs leading-5 font-semibold;
+  }
+
+  .text-base-regular {
+    @apply text-sm leading-6 font-normal;
+  }
+
+  .text-base-semi {
+    @apply text-sm leading-6 font-semibold;
+  }
+
+  .text-large-regular {
+    @apply text-base leading-6 font-normal;
+  }
+
+  .text-large-semi {
+    @apply text-base leading-6 font-semibold;
+  }
+
+  .text-xl-regular {
+    @apply text-2xl leading-[36px] font-normal;
+  }
+
+  .text-xl-semi {
+    @apply text-2xl leading-[36px] font-semibold;
+  }
+
+  .text-2xl-regular {
+    @apply text-[30px] leading-[48px] font-normal;
+  }
+
+  .text-2xl-semi {
+    @apply text-[30px] leading-[48px] font-semibold;
+  }
+
+  .text-3xl-regular {
+    @apply text-[32px] leading-[44px] font-normal;
+  }
+
+  .text-3xl-semi {
+    @apply text-[32px] leading-[44px] font-semibold;
+  }
+}

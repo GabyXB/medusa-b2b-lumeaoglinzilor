@@ -1,0 +1,35 @@
+# =============================================================================
+#  Cloudflare Tunnel — config.yml (A.2, planificare_2.md)
+#
+#  Tuneleaza traficul de pe lumeaoglinzilor.com direct catre nginx-ul local
+#  (legat pe 127.0.0.1:80, vezi docker-compose.yml), fara niciun port
+#  deschis public pe router/firewall. TLS se termina la Cloudflare.
+#
+#  Instalare (o singura data, pe masina owner-ului):
+#    1. cloudflared login                                  (autentificare cont Cloudflare)
+#    2. cloudflared tunnel create medusa-lumeaoglinzilor    (genereaza <TUNNEL_ID> + credentials-file)
+#    3. Completeaza <TUNNEL_ID> si calea credentials-file mai jos.
+#    4. cloudflared tunnel route dns medusa-lumeaoglinzilor www.lumeaoglinzilor.com
+#       cloudflared tunnel route dns medusa-lumeaoglinzilor api.lumeaoglinzilor.com
+#       cloudflared tunnel route dns medusa-lumeaoglinzilor panel.lumeaoglinzilor.com
+#    5. cloudflared service install                        (serviciu Windows, pornire automata la boot)
+#    6. sc config Cloudflared start= demand                 (OPTIONAL — vezi OPRIRE-TUNEL.md
+#                                                             daca vrei pornire manuala, nu automata)
+#
+#  Pentru oprire completa (ex. inainte de a inchide PC-ul), vezi
+#  infra/cloudflared/OPRIRE-TUNEL.md.
+# =============================================================================
+
+tunnel: 5af04810-fac6-4508-a1ec-fe4cedfdc8b0
+credentials-file: C:\Users\pavel\.cloudflared\5af04810-fac6-4508-a1ec-fe4cedfdc8b0.json
+
+ingress:
+  - hostname: www.lumeaoglinzilor.com
+    service: http://localhost:80
+  - hostname: api.lumeaoglinzilor.com
+    service: http://localhost:80
+  - hostname: panel.lumeaoglinzilor.com
+    service: http://localhost:80
+  # Catch-all obligatoriu — orice alt hostname/request nemapat primeste 404
+  # in loc sa cada pe primul ingress din lista.
+  - service: http_status:404

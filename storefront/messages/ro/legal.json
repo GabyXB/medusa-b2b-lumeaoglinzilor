@@ -1,0 +1,39 @@
+{
+  "Legal": {
+    "lastUpdated": "Ultima actualizare: {date}"
+  },
+  "Footer": {
+    "legal": "Informații legale",
+    "terms": "Termeni și Condiții",
+    "privacy": "Politica de confidențialitate",
+    "cookiePolicy": "Politică de cookie-uri",
+    "cookieSettings": "Setări cookie-uri"
+  },
+  "Review": {
+    "acceptCheckbox": "Am citit și sunt de acord cu <terms>Termenii și condițiile</terms> și cu <privacy>Politica de confidențialitate</privacy>.",
+    "acceptCheckboxError": "Trebuie să accepți termenii și politica de confidențialitate pentru a plasa comanda."
+  },
+  "Cookie": {
+    "bannerTitle": "Acest site folosește cookie-uri",
+    "bannerBody": "Folosim cookie-uri strict necesare pentru funcționarea site-ului și, doar cu acordul tău, cookie-uri de marketing. Detalii în",
+    "policyLink": "Politica de cookie-uri",
+    "acceptAll": "Acceptă tot",
+    "rejectAll": "Respinge tot",
+    "customize": "Personalizează",
+    "savePrefs": "Salvează preferințele",
+    "close": "Închide",
+    "saved": "Preferințele au fost salvate.",
+    "settingsTitle": "Setări cookie-uri",
+    "settingsIntro": "Gestionează ce categorii de cookie-uri permiti. Cookie-urile strict necesare nu pot fi dezactivate. Detalii în",
+    "cat": {
+      "necessary": {
+        "title": "Strict necesare",
+        "desc": "Indispensabile pentru funcționarea site-ului: coșul de cumpărături, sesiunea de autentificare, preferința de limbă și memorarea acestei alegeri. Mereu active."
+      },
+      "marketing": {
+        "title": "Marketing",
+        "desc": "Folosite pentru a măsura eficiența campaniilor și pentru remarketing. Momentan nu rulează niciun script de marketing pe site."
+      }
+    }
+  }
+}

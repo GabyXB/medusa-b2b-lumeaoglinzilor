@@ -1,0 +1,39 @@
+{
+  "Legal": {
+    "lastUpdated": "Last updated: {date}"
+  },
+  "Footer": {
+    "legal": "Legal",
+    "terms": "Terms and Conditions",
+    "privacy": "Privacy Policy",
+    "cookiePolicy": "Cookie Policy",
+    "cookieSettings": "Cookie settings"
+  },
+  "Review": {
+    "acceptCheckbox": "I have read and agree to the <terms>Terms and Conditions</terms> and the <privacy>Privacy Policy</privacy>.",
+    "acceptCheckboxError": "You must accept the terms and privacy policy to place the order."
+  },
+  "Cookie": {
+    "bannerTitle": "This site uses cookies",
+    "bannerBody": "We use strictly necessary cookies to run the site and, only with your consent, marketing cookies. Details in the",
+    "policyLink": "Cookie Policy",
+    "acceptAll": "Accept all",
+    "rejectAll": "Reject all",
+    "customize": "Customize",
+    "savePrefs": "Save preferences",
+    "close": "Close",
+    "saved": "Your preferences have been saved.",
+    "settingsTitle": "Cookie settings",
+    "settingsIntro": "Manage which cookie categories you allow. Strictly necessary cookies cannot be disabled. Details in the",
+    "cat": {
+      "necessary": {
+        "title": "Strictly necessary",
+        "desc": "Essential for the site to work: shopping cart, sign-in session, language preference and remembering this choice. Always active."
+      },
+      "marketing": {
+        "title": "Marketing",
+        "desc": "Used to measure campaign performance and for remarketing. No marketing script currently runs on the site."
+      }
+    }
+  }
+}

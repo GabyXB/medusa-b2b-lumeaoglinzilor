@@ -1,0 +1,37 @@
+import { listCollections } from "@/lib/data/collections"
+import { getRegion } from "@/lib/data/regions"
+import ProductRail from "@/modules/home/components/featured-products/product-rail"
+
+export default async function FeaturedProducts({
+  countryCode,
+}: {
+  countryCode: string
+}) {
+  const { collections } = await listCollections({
+    limit: "3",
+    fields: "*products",
+  })
+  const region = await getRegion(countryCode)
+
+  if (!collections || !region) {
+    return null
+  }
+
+  const withProducts = collections.filter(
+    (c) => (c.products?.length ?? 0) > 0
+  )
+
+  if (withProducts.length === 0) {
+    return null
+  }
+
+  return (
+    <ul className="flex flex-col divide-y divide-lamp-line">
+      {withProducts.map((collection) => (
+        <li key={collection.id}>
+          <ProductRail collection={collection} region={region} />
+        </li>
+      ))}
+    </ul>
+  )
+}

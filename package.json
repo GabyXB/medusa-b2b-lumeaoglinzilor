@@ -1,0 +1,20 @@
+{
+  "name": "medusa-b2b-for-railway-devtools",
+  "private": true,
+  "description": "Root-level convenience scripts for local dev only. backend/ and storefront/ remain independent services with their own package.json - this file is not used by Railway.",
+  "scripts": {
+    "soft-restart": "powershell -ExecutionPolicy Bypass -File soft-restart.ps1",
+    "hard-restart": "powershell -ExecutionPolicy Bypass -File hard-restart.ps1",
+    "nginx:up": "docker compose up -d nginx",
+    "nginx:down": "docker compose down",
+    "nginx:reload": "docker compose exec nginx nginx -t && docker compose exec nginx nginx -s reload",
+    "nginx:test": "docker compose exec nginx nginx -t",
+    "nginx:logs": "docker compose logs -f nginx",
+    "meili:up": "docker compose up -d meilisearch",
+    "meili:logs": "docker compose logs -f meilisearch",
+    "meili:down": "docker compose stop meilisearch"
+  },
+  "dependencies": {
+    "headroom-ai": "^0.37.0"
+  }
+}

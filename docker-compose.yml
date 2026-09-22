@@ -1,0 +1,67 @@
+# Infra locala pentru dezvoltare / self-hosting (Windows + Docker Desktop).
+#
+# Contine reverse proxy-ul nginx. Backend-ul si storefront-ul ruleaza pe HOST
+# prin `pnpm dev` (vezi hard-restart.ps1) — nu in Docker. Redis ruleaza in
+# continuare in containerul separat `medusa-redis` (vezi comenzi.md); nu e
+# gestionat de acest fisier ca sa nu-i atinga datele.
+#
+#   pnpm nginx:up        # porneste / reincarca proxy-ul
+#   pnpm nginx:down      # opreste TOT
+#   pnpm nginx:reload    # aplica modificari din infra/nginx/ fara downtime
+#   pnpm nginx:logs      # urmareste logurile nginx
+#   pnpm meili:up        # porneste MeiliSearch (cautare produse, task 25)
+#   pnpm meili:logs      # urmareste logurile MeiliSearch
+#
+# Acces dupa pornire (necesita liniile din fisierul hosts — vezi comenzi.md):
+#   http://www.localhost        -> storefront
+#   http://panel.localhost      -> backend + Admin (/app)
+#   http://127.0.0.1:7700       -> MeiliSearch (doar loopback; apelat de backend)
+#
+# Variabile citite din `.env` la radacina (vezi `.env.example`):
+#   MEILI_MASTER_KEY
+
+services:
+  nginx:
+    image: nginx:1.27-alpine
+    container_name: medusa-nginx
+    restart: unless-stopped
+    ports:
+      # Legat DOAR pe 127.0.0.1: cu Cloudflare Tunnel (cloudflared) nu mai e
+      # nevoie de port public — tunelul se conecteaza direct la nginx local.
+      # Strat suplimentar de aparare daca routerul are vreun forward uitat activ.
+      - "127.0.0.1:80:80"
+      # - "443:443"   # de decomentat cand adaugi blocul HTTPS
+    volumes:
+      - ./infra/nginx/conf.d:/etc/nginx/conf.d:ro
+      - ./infra/nginx/snippets:/etc/nginx/snippets:ro
+      - ./infra/nginx/html:/etc/nginx/html:ro
+      # - ./infra/nginx/certs:/etc/nginx/certs:ro   # certificate, pentru HTTPS
+    extra_hosts:
+      # Permite containerului sa ajunga la procesele node de pe host.
+      - "host.docker.internal:host-gateway"
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/nginx-health"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+      start_period: 5s
+
+  # --- Cautare produse (task 25) -----------------------------------------
+  # MeiliSearch: motor de cautare full-text, insensibil la diacritice.
+  # Port publicat DOAR pe loopback — apelat de backend-ul de pe host (pnpm dev),
+  # nu direct din browser. Storefront-ul apeleaza /store/search pe backend.
+  meilisearch:
+    image: getmeili/meilisearch:v1.12
+    container_name: medusa-meilisearch
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:7700:7700"
+    environment:
+      MEILI_MASTER_KEY: ${MEILI_MASTER_KEY:-masterKeyChangeMe}
+      MEILI_ENV: development
+      MEILI_NO_ANALYTICS: "true"
+    volumes:
+      - meilisearch-data:/meili_data
+
+volumes:
+  meilisearch-data:
