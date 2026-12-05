@@ -60,7 +60,7 @@ Proiectul original era gândit doar pentru Railway (S3/bucket). Cum planul e sel
 
 ```env
 STORAGE_DRIVER=local
-LOCAL_UPLOAD_DIR=C:\Users\pavel\Documents\e-commerce_abel\medusa-b2b-for-railway-main\backend\static
+LOCAL_UPLOAD_DIR=C:\path\to\medusa-b2b\backend\static
 ```
 
 - `STORAGE_DRIVER=local` (implicit) → fișierele sunt scrise pe disc local, servite de backend pe `/static`.

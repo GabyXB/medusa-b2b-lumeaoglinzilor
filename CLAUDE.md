@@ -131,7 +131,7 @@ first task boundary instead of never.
 Loading a skill is not complete until you have queried the observation
 log for OPEN observations naming it and read their bodies:
   grep -l "skill:.*<skill-name>" \
-    C:\Users\pavel\.claude\projects\C--Users-pavel-Documents-e-commerce-abel-medusa-b2b-for-railway-main\memory\skill-observations\observation-log\*.md
+    <LOCAL_CLAUDE_MEMORY_DIR>\skill-observations\observation-log\*.md
 Apply their insights to the current work, even if the skill file hasn't
 been updated yet. Run this at every skill load, however many skills load
 in one session. The session-start scan does not cover it: that is a
@@ -139,12 +139,12 @@ frontmatter sweep over every observation at session start, this is a
 body-level lookup for one skill at the moment its rules are applied.
 
 The task-observer workspace for this project is:
-  C:\Users\pavel\.claude\projects\C--Users-pavel-Documents-e-commerce-abel-medusa-b2b-for-railway-main\memory
+  <LOCAL_CLAUDE_MEMORY_DIR>
 Every path the skill uses derives from that root and nothing else:
-  C:\Users\pavel\.claude\projects\C--Users-pavel-Documents-e-commerce-abel-medusa-b2b-for-railway-main\memory\skill-observations\observation-log\   (the log)
-  C:\Users\pavel\.claude\projects\C--Users-pavel-Documents-e-commerce-abel-medusa-b2b-for-railway-main\memory\skill-observations\cross-cutting-principles.md
-  C:\Users\pavel\.claude\projects\C--Users-pavel-Documents-e-commerce-abel-medusa-b2b-for-railway-main\memory\skill-updates\                        (staging root)
-  C:\Users\pavel\.claude\projects\C--Users-pavel-Documents-e-commerce-abel-medusa-b2b-for-railway-main\memory\skill-updates\PENDING.md              (staging manifest)
+  <LOCAL_CLAUDE_MEMORY_DIR>\skill-observations\observation-log\   (the log)
+  <LOCAL_CLAUDE_MEMORY_DIR>\skill-observations\cross-cutting-principles.md
+  <LOCAL_CLAUDE_MEMORY_DIR>\skill-updates\                        (staging root)
+  <LOCAL_CLAUDE_MEMORY_DIR>\skill-updates\PENDING.md              (staging manifest)
 Never resolve any of them from the current working
 directory — a cwd inside an ephemeral checkout (a git worktree, a temporary
 clone) is torn down and takes the log with it. Never place the workspace

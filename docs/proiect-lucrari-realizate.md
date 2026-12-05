@@ -631,7 +631,7 @@ Urme găsite: `infra/cloudflared/config.yml`, `infra/cloudflared/OPRIRE-TUNEL.md
 
 **Ce a fost configurat (confirmat din cod/config):**
 - **Cloudflare Tunnel** (`cloudflared`) — tunel numit `medusa-lumeaoglinzilor`
-  (`tunnel: 5af04810-fac6-4508-a1ec-fe4cedfdc8b0`), rutează `www.`/`api.`/
+  (`tunnel: <TUNNEL_ID>`), rutează `www.`/`api.`/
   `panel.lumeaoglinzilor.com` direct către nginx-ul local (`127.0.0.1:80`), fără niciun port
   deschis pe router. TLS se termină la Cloudflare. Instalat ca serviciu Windows
   (`cloudflared service install`), cu pornire opțional manuală (`sc config Cloudflared
@@ -713,7 +713,7 @@ proprietar și pe o decizie neluată privind politica DMARC (`p=none` acum, upgr
   eșuat, cont admin nou), preferat unei alternative WhatsApp neoficiale (CallMeBot), respinsă.
   Bot-ul și `TELEGRAM_CHAT_ID` sunt secrete, configurate direct în `.env`, nu în cod.
 - **`age`** (unelte de criptare) — instalat via `winget` pentru criptarea backup-urilor locale;
-  perechea de chei privată stocată în afara repo-ului (`C:\Users\pavel\.backup-keys\`).
+  perechea de chei privată stocată în afara repo-ului (`C:\Users\<USER>\.backup-keys\`).
 
 ---
 

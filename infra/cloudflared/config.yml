@@ -20,8 +20,8 @@
 #  infra/cloudflared/OPRIRE-TUNEL.md.
 # =============================================================================
 
-tunnel: 5af04810-fac6-4508-a1ec-fe4cedfdc8b0
-credentials-file: C:\Users\pavel\.cloudflared\5af04810-fac6-4508-a1ec-fe4cedfdc8b0.json
+tunnel: <TUNNEL_ID>
+credentials-file: C:\Users\<USER>\.cloudflared\<TUNNEL_ID>.json
 
 ingress:
   - hostname: www.lumeaoglinzilor.com

@@ -130,7 +130,7 @@ ele rămâne E.1 (middleware `rate-limiter-flexible` pe Redis, P1, neimplementat
 ## 31.13 — Backup criptat + restore de test (securitate §10 H) — 2026-09-12
 
 Detalii complete în `rollback/27-backup-encrypted-h.md`. Instalat `age` (winget), generată
-pereche de chei (privată în `C:\Users\pavel\.backup-keys\`, în afara repo-ului, permisiuni
+pereche de chei (privată în `C:\Users\<USER>\.backup-keys\`, în afara repo-ului, permisiuni
 restrânse). Script nou `infra/backup/backup.ps1`: `pg_dump` (`medusa-b2b`) +
 `backend/static/` + `facturi/` + `backend/.env` → `.zip` → criptat cu `age` → retenție 7
 zile. `infra/backup/README.md` — restore + activare Task Scheduler.

@@ -11,8 +11,8 @@ pe PC-ul de producție (`server.md`) sau când apar date reale.
 ## Cheia de criptare
 
 - **Publică** (poate fi expusă oriunde, e hardcodată în `backup.ps1`):
-  `age1445n03jaytg3nc0k6yttz5kcff7zlhryu3tzs9sw8ertlkjuu5rq9phnyw`
-- **Privată**: `C:\Users\pavel\.backup-keys\medusa-b2b-age-key.txt` — **NU e în acest
+  `<AGE_PUBLIC_KEY>`
+- **Privată**: `C:\Users\<USER>\.backup-keys\medusa-b2b-age-key.txt` — **NU e în acest
   repo**, permisiuni restrânse doar la contul curent (`icacls`). **De mutat într-un
   password manager** (când owner-ul instalează unul, §10 secțiunea A) sau copiat pe un
   disc extern separat — dacă se pierde acest fișier, backup-urile existente devin
@@ -24,16 +24,16 @@ pe PC-ul de producție (`server.md`) sau când apar date reale.
 powershell -NoProfile -ExecutionPolicy Bypass -File infra\backup\backup.ps1
 ```
 
-Rezultat: `C:\Users\pavel\medusa-backups\medusa-backup-<timestamp>.zip.age` +
-log în `C:\Users\pavel\medusa-backups\backup.log`. Fișierele necriptate intermediare
+Rezultat: `C:\path\to\medusa-backups\medusa-backup-<timestamp>.zip.age` +
+log în `C:\path\to\medusa-backups\backup.log`. Fișierele necriptate intermediare
 sunt șterse la final (chiar și la eroare, prin `catch`).
 
 ## Restore (test sau recuperare reală)
 
 ```powershell
 # 1. Decriptare
-$AgeBin = "C:\Users\pavel\AppData\Local\Microsoft\WinGet\Packages\FiloSottile.age_Microsoft.Winget.Source_8wekyb3d8bbwe\age\age.exe"
-& $AgeBin -d -i "C:\Users\pavel\.backup-keys\medusa-b2b-age-key.txt" -o restore.zip medusa-backup-<timestamp>.zip.age
+$AgeBin = "$env:LOCALAPPDATA\Microsoft\WinGet\Packages\FiloSottile.age_Microsoft.Winget.Source_8wekyb3d8bbwe\age\age.exe"
+& $AgeBin -d -i "C:\Users\<USER>\.backup-keys\medusa-b2b-age-key.txt" -o restore.zip medusa-backup-<timestamp>.zip.age
 
 # 2. Dezarhivare
 Expand-Archive restore.zip -DestinationPath restore-test

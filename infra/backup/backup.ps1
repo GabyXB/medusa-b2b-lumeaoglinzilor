@@ -9,10 +9,10 @@
 
 $ErrorActionPreference = "Stop"
 
-$RepoRoot = "C:\Users\pavel\Documents\e-commerce_abel\medusa-b2b-for-railway-main"
-$BackupRoot = "C:\Users\pavel\medusa-backups"
-$AgePublicKey = "age1445n03jaytg3nc0k6yttz5kcff7zlhryu3tzs9sw8ertlkjuu5rq9phnyw"
-$AgeBin = "C:\Users\pavel\AppData\Local\Microsoft\WinGet\Packages\FiloSottile.age_Microsoft.Winget.Source_8wekyb3d8bbwe\age\age.exe"
+$RepoRoot = "C:\path\to\medusa-b2b"
+$BackupRoot = "C:\path\to\medusa-backups"
+$AgePublicKey = "<AGE_PUBLIC_KEY>"
+$AgeBin = "$env:LOCALAPPDATA\Microsoft\WinGet\Packages\FiloSottile.age_Microsoft.Winget.Source_8wekyb3d8bbwe\age\age.exe"
 $RetentionDays = 7
 
 $Timestamp = Get-Date -Format "yyyy-MM-dd_HHmmss"
